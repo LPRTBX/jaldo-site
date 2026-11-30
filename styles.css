@@ -165,3 +165,34 @@ details p{padding:0 22px 20px;font-size:16px;line-height:1.6;color:var(--muted)}
 .calc .out{font-size:32px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* JALDO Core stack diagram */
+.os{display:flex;flex-direction:column;gap:10px;max-width:920px}
+.os .ly{border-radius:8px;padding:18px 22px;border:1px solid #243756;background:var(--panel);color:#fff;display:flex;flex-direction:column;gap:6px}
+.os .ly .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.os .ly b{font-family:Manrope,sans-serif;font-size:21px;font-weight:800}
+.os .ly span{font-size:15px;line-height:1.5;color:#D9E1E8}
+.os .mid{border:2px solid var(--teal);background:var(--navy);padding:24px 26px}
+.os .mid b{font-size:28px}
+.os .mid .row{gap:8px}
+.os .mid .pill{border:1px solid #2B4263;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:#fff}
+.os .arr{text-align:center;color:var(--teal);font-weight:700;font-size:14px;letter-spacing:.04em}
+.os .two{display:flex;gap:10px;flex-wrap:wrap}
+.os .two .ly{flex:1 1 200px}
+
+/* Path of a decision */
+.path{display:flex;flex-direction:column;max-width:980px;border-top:1px solid var(--line)}
+.path .p{display:grid;grid-template-columns:48px 1fr;gap:4px 16px;padding:20px 8px;border-bottom:1px solid var(--line);background:#fff}
+.path .p .n{font-family:ui-monospace,Menlo,monospace;font-size:14px;font-weight:700;color:var(--orange);padding-top:4px}
+.path .p h3{font-size:21px;font-weight:700;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.path .p p{grid-column:2;font-size:16px;line-height:1.55;color:var(--muted)}
+.tg{font-family:Inter,sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--teal-d);border:1px solid var(--line);background:var(--tint2);border-radius:4px;padding:3px 8px}
+.tg.ai{color:#B4501C;border-color:#E8B48F;background:#FDF3EA}
+.path .p.key{background:var(--tint);border-left:4px solid var(--teal-d)}
+.path .p.key .tg{background:#fff}
+.oi{display:flex;gap:0;flex-wrap:wrap;max-width:980px}
+.oi .o{flex:1 1 260px;border-top:3px solid var(--teal-d);padding:18px 20px 6px 0}
+.oi .o .n{font-size:13px;font-weight:700;color:var(--teal-d);letter-spacing:.1em}
+.oi .o h3{font-size:24px;font-weight:800;margin:4px 0 6px}
+.oi .o p{font-size:16px;line-height:1.55;color:var(--muted)}
+.fine{font-size:13px;color:#8FA2B5}
