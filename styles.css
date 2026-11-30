@@ -196,3 +196,16 @@ details p{padding:0 22px 20px;font-size:16px;line-height:1.6;color:var(--muted)}
 .oi .o h3{font-size:24px;font-weight:800;margin:4px 0 6px}
 .oi .o p{font-size:16px;line-height:1.55;color:var(--muted)}
 .fine{font-size:13px;color:#8FA2B5}
+
+/* Build / Are / Creating, lens */
+.three{display:flex;flex-wrap:wrap;gap:20px;max-width:1100px}
+.three .t{flex:1 1 300px;border-top:3px solid var(--teal-d);padding:18px 0 4px}
+.three .t .k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d)}
+.three .t h3{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:6px 0 8px}
+.three .t p{font-size:17px;line-height:1.55;color:var(--muted)}
+.lens{display:flex;flex-wrap:wrap;gap:8px;max-width:1000px}
+.lens .l1{flex:1 1 150px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:14px 16px}
+.lens .l1 b{display:block;font-size:17px}
+.lens .l1 span{font-size:14px;color:var(--muted)}
+.lens .l1.j{background:var(--navy);border-color:var(--navy);flex-basis:220px}
+.lens .l1.j b{color:var(--teal)}.lens .l1.j span{color:#D9E1E8}
